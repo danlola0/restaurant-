@@ -1,0 +1,6 @@
+{
+  "name": "Umoja - Restaurant & Menu Digital",
+  "description": "Application web de menu restaurant avec QR Code et espace de gestion pour le restaurant Umoja.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
